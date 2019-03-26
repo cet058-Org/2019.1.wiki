@@ -69,7 +69,7 @@ Adição de funcionalidades é bem-vinda poderá melhorar a nota da dupla.
 8. Brandon Ribeiro (ribeirobrandon) e Bruna Oliveira (xXxMadnessxXx) - <https://github.com/ribeirobrandon/projetocomp>
 9. Valber Francisco (valberf) e Daniel Lucas (danlss) - <https://github.com/valberf/projeto_compiladores>
 10. Matheus Almeida (matalmeida) e Alexandre Pedrecal (pedrecal) - <https://github.com/CET058-AM>
-11. Gabriel Figueiredo (gfgoes) e Marcos Fortuna (MarcosFortuna) - <?>
+11. Gabriel Figueiredo (gfgoes) e Marcos Fortuna (MarcosFortuna) - <https://github.com/MarcosFortuna/CET-058-2019.1->
 12. Márcio André (androca) e *** - <https://github.com/androca/compiladores>
 13. 
  
