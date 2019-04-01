@@ -25,7 +25,7 @@ O link para os slides vocês podem encontrar abaixo. Note que quando atualizados
 <a name="avaliacoes"></a>
 # Avaliações
 
-- 01/04/2019 - Prova 1
+- 08/04/2019 - Prova 1
 - 10/06/2019 - Prova 2
 - 26/06/2019 - Projeto Final de Compiladores
 
