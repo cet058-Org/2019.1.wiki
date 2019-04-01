@@ -17,6 +17,11 @@ O link para os slides vocês podem encontrar abaixo. Note que quando atualizados
 <a name="exercicios"></a>
 # Exercícios
 
+## Análise Léxica
+- Fazer exercícios da seção 3.3 do livro (AHO, 1995; p. 78)
+- Fazer exercícios da página 88 e 89 do livro (AHO, 1995)
+- Fazer os Exercícios das Páginas 96 e 97 do livro (AHO, 1995)
+
 <a name="avaliacoes"></a>
 # Avaliações
 
