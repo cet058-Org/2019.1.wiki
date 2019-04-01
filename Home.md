@@ -106,4 +106,8 @@ O analisador léxico deverá então identificar os tokens.
 
 [AHO, Alfred V. .. [et al.]. Compiladores: princípios, técnicas e ferramentas - 2ª edição. Pearson 648 ISBN 9788588639249]() - Disponível na Biblioteca
 
+## Tutoriais
+
+[Slides sobre Análise Sintática com Bison](https://elearning.dei.unipd.it/pluginfile.php/104625/mod_resource/content/1/04%20-%20Syntax%20Analysis%20%28part%20II%20-%20Bison%29.pdf)
+
 # Perguntas e Respostas <a name="perguntas-e-respostas"></a>
