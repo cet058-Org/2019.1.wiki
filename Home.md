@@ -12,8 +12,8 @@ Bem-vindos ao nosso wiki para a disciplina CET058!
 
 O link para os slides vocês podem encontrar abaixo. Note que quando atualizados, os novos slides estarão disponíveis neste mesmo link. Ative as notificações para este repositório.
 
-[Download dos Slides](https://github.com/CET058/2019.1/raw/master/slides.pptx)
-[Introdução ao GIT](https://github.com/cet058/2019.1/raw/master/introducao_ao_git.pptx)
+* [Download dos Slides](https://github.com/CET058/2019.1/raw/master/slides.pptx)
+* [Introdução ao GIT](https://github.com/cet058/2019.1/raw/master/introducao_ao_git.pptx)
 
 <a name="exercicios"></a>
 # Exercícios
