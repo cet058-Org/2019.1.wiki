@@ -18,7 +18,14 @@ O link para os slides vocês podem encontrar abaixo. Note que quando atualizados
 <a name="exercicios"></a>
 # Exercícios
 
+Abaixo os exercícios que servirão de base para as avaliações.
+
+## Expressões Regulares
+
+- [AWK](https://github.com/cet058/2019.1/tree/master/expressoes_regulares/awk/exercicios/ex01)
+
 ## Análise Léxica
+- [Flex](https://github.com/cet058/2019.1/tree/master/flex/exercicio1)
 - Fazer exercícios da seção 3.3 do livro (AHO, 1995; p. 78)
 - Fazer exercícios da página 88 e 89 do livro (AHO, 1995)
 - Fazer os Exercícios das Páginas 96 e 97 do livro (AHO, 1995)
