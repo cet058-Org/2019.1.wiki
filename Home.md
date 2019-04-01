@@ -1,10 +1,12 @@
 Bem-vindos ao nosso wiki para a disciplina CET058!
 
 - [Slides](#slides)
-- [Exercícios](#exerc-cios)
-- [Avaliações](#avalia--es)
+- [Exercícios](#exercicios)
+- [Avaliações](#avaliacoes)
 - [Detalhes do Projeto](#detalhes-do-projeto)
-- [Bibliografia e Referências](#bibliografia-e-refer-ncias)
+   - [Analisador Léxico](#analisador-lexico)
+   - [Equipes 2019.1](equipes_2019.1)
+- [Bibliografia e Referências](#bibliografia-e-referencias)
 
 # Slides
 
@@ -12,8 +14,10 @@ O link para os slides vocês podem encontrar abaixo. Note que quando atualizados
 
 [Download dos Slides](https://github.com/CET058/2019.1/raw/master/slides.pptx)
 
+<a name="exercicios"></a>
 # Exercícios
 
+<a name="avaliacoes"></a>
 # Avaliações
 
 - 01/04/2019 - Prova 1
@@ -56,6 +60,18 @@ A definição da linguagem é chave e poderá mudar com o tempo visto que comple
 
 Adição de funcionalidades é bem-vinda poderá melhorar a nota da dupla.
 
+
+<a name="analisador-lexico"></a>
+## Analisador Léxico
+
+Para criação do analisador léxico utilize o Flex. Defina os lexemas da sua linguagem e extraia os tokens do mesmo.
+O código deverá ser enviado para o repositório do grupo e deve consistir de uma arquivo flex (.l). A documentação
+da linguagem deve ser feita no Wiki do seu repositório.
+
+Como entrada, dê um programa que recebe como entrada um vetor e faz uma busca sequencial por um número específico.
+O analisador léxico deverá então identificar os tokens.
+
+<a name="equipes"></a>
 ## Equipes 2019.1
 
 1. Eduardo Reis Nobre (reisnobre) e Raí Sales Pereira (pqnotavel) - 
@@ -73,11 +89,11 @@ Adição de funcionalidades é bem-vinda poderá melhorar a nota da dupla.
 12. Márcio André (androca) e *** - <https://github.com/androca/compiladores>
 13. 
  
-
-# Bibliografia e Referências
+<a name="bibliografia-e-referencias"></a>
+# Bibliografia e Referências 
 
 ## Bibliografia Primária
 
 [AHO, Alfred V. .. [et al.]. Compiladores: princípios, técnicas e ferramentas - 2ª edição. Pearson 648 ISBN 9788588639249]() - Disponível na Biblioteca
 
-# Perguntas e Respostas
+# Perguntas e Respostas <a name="perguntas-e-respostas"></a>
