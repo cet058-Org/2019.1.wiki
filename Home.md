@@ -72,7 +72,7 @@ Adição de funcionalidades é bem-vinda poderá melhorar a nota da dupla.
 
 
 <a name="analisador-lexico"></a>
-## Analisador Léxico
+## Analisador Léxico (Entrega 24/04)
 
 Para criação do analisador léxico utilize o Flex. Defina os lexemas da sua linguagem e extraia os tokens do mesmo.
 O código deverá ser enviado para o repositório do grupo e deve consistir de uma arquivo flex (.l). A documentação
