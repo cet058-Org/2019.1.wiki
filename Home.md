@@ -96,7 +96,7 @@ O analisador léxico deverá então identificar os tokens.
 9. Valber Francisco (valberf) e Daniel Lucas (danlss) - <https://github.com/valberf/projeto_compiladores>
 10. Matheus Almeida (matalmeida) e Alexandre Pedrecal (pedrecal) - <https://github.com/CET058-AM>
 11. Gabriel Figueiredo (gfgoes) e Marcos Fortuna (MarcosFortuna) - <https://github.com/MarcosFortuna/CET-058-2019.1->
-12. Márcio André (androca) e *** - <https://github.com/androca/compiladores>
+12. Márcio André (androca) e Victor Batista? - <https://github.com/androca/compiladores> (Wiki <https://github.com/batista-victor/CET058/wiki>)
 13. 
  
 <a name="bibliografia-e-referencias"></a>
