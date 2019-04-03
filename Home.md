@@ -90,7 +90,7 @@ O analisador léxico deverá então identificar os tokens.
 3. Higor Belém (higorbelem) e Isaac Allef (isaac-allef)  - <https://github.com/isaac-allef/compiladores_CET058>
 4. Camila Dias (cdbarbosa) e Ian Moreira (ianmoreira) - <https://github.com/cdbarbosa/Projeto-CET058>
 5. Jefson Matos (jefson19) e Thales Augusto (tarv7) - <https://github.com/jefson19/compiladores>
-6. Marcos Rogério (mrpsousa) e Felipe Cardoso () - <https://github.com/mrpsousa/compiladores2019>
+6. Marcos Rogério (mrpsousa) e Felipe Cardoso () - <https://github.com/felipe250/compiladores_2019.1>
 7. Thiago Bomfim da Silva (thiago-bomfim) e Adonias Alcântra (AdoniasAcantara) - <https://github.com/thiago-bomfim/CET058-2019.1>
 8. Brandon Ribeiro (ribeirobrandon) e Bruna Oliveira (xXxMadnessxXx) - <https://github.com/ribeirobrandon/projetocomp>
 9. Valber Francisco (valberf) e Daniel Lucas (danlss) - <https://github.com/valberf/projeto_compiladores>
