@@ -122,8 +122,8 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 | Adonias Alcantara De Souza Neto    |                                  |                 |       |
 | Adriano De Jesus Passos            |                                  |                 |       |
 | Alexandre Pedrecal Campos          |                                  |                 |       |
-| Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 15/04 |
-| Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 15/04 |
+| Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 17/04 |
+| Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 17/04 |
 | Camila Dias Barbosa                |                                  |                 |       |
 | Daniel Lucas Santana Santos        |                                  |                 |       |
 | Eduardo Dantas Do Nascimento       |                                  |                 |       |
