@@ -103,34 +103,34 @@ O analisador léxico deverá então identificar os tokens.
 <a name="seminarios"></a>
 # Seminários
 
-| Aluno                              | Tópico | Pag. Livro |
-|------------------------------------|--------|------------|
-| Adonias Alcantara De Souza Neto    |        |            |
-| Adriano De Jesus Passos            |        |            |
-| Alexandre Pedrecal Campos          |        |            |
-| Brandon Antunes Neri Ribeiro       |        |            |
-| Bruna Oliveira Hermenegildo        |        |            |
-| Camila Dias Barbosa                |        |            |
-| Daniel Lucas Santana Santos        |        |            |
-| Eduardo Dantas Do Nascimento       |        |            |
-| Eduardo Jose Dos Reis Nobre Junior |        |            |
-| Felipe Oliveira Cardoso            |        |            |
-| Gabriel Figueiredo Góes            |        |            |
-| Higor Belem De Oliveira            |        |            |
-| Ian Andrade Moreira                |        |            |
-| Isaac Állef Santos Cruz            |        |            |
-| Italo Ramos Pinto Da Conceição     |        |            |
-| Janio De Jesús Carvalho Júnior     |        |            |
-| Jefson Alves Matos                 |        |            |
-| Marcio Andre Oliveira Santos       |        |            |
-| Marcos Rogerio Pinheiro Sousa      |        |            |
-| Marcos Vinicius Fortuna Figueiredo |        |            |
-| Matheus Almeida Santos Anjos       |        |            |
-| Raí Sales Pereira Bizerra          |        |            |
-| Thales Augusto Ramos Vieira        |        |            |
-| Thiago Bomfim Da Silva             |        |            |
-| Valber Francisco Dos Santos        |        |            |
-| Victor Batista De Oliveira         |        |            |
+| Aluno                              | Tópico                           | Livro           | Data  |
+|------------------------------------|----------------------------------|-----------------|-------|
+| Adonias Alcantara De Souza Neto    | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 15/04 |
+| Adriano De Jesus Passos            |                                  |                 |       |
+| Alexandre Pedrecal Campos          |                                  |                 |       |
+| Brandon Antunes Neri Ribeiro       |                                  |                 |       |
+| Bruna Oliveira Hermenegildo        |                                  |                 |       |
+| Camila Dias Barbosa                |                                  |                 |       |
+| Daniel Lucas Santana Santos        |                                  |                 |       |
+| Eduardo Dantas Do Nascimento       |                                  |                 |       |
+| Eduardo Jose Dos Reis Nobre Junior |                                  |                 |       |
+| Felipe Oliveira Cardoso            |                                  |                 |       |
+| Gabriel Figueiredo Góes            |                                  |                 |       |
+| Higor Belem De Oliveira            |                                  |                 |       |
+| Ian Andrade Moreira                |                                  |                 |       |
+| Isaac Állef Santos Cruz            |                                  |                 |       |
+| Italo Ramos Pinto Da Conceição     |                                  |                 |       |
+| Janio De Jesús Carvalho Júnior     |                                  |                 |       |
+| Jefson Alves Matos                 |                                  |                 |       |
+| Marcio Andre Oliveira Santos       |                                  |                 |       |
+| Marcos Rogerio Pinheiro Sousa      |                                  |                 |       |
+| Marcos Vinicius Fortuna Figueiredo |                                  |                 |       |
+| Matheus Almeida Santos Anjos       |                                  |                 |       |
+| Raí Sales Pereira Bizerra          |                                  |                 |       |
+| Thales Augusto Ramos Vieira        |                                  |                 |       |
+| Thiago Bomfim Da Silva             |                                  |                 |       |
+| Valber Francisco Dos Santos        |                                  |                 |       |
+| Victor Batista De Oliveira         |                                  |                 |       |
 
 <a name="bibliografia-e-referencias"></a>
 # Bibliografia e Referências 
