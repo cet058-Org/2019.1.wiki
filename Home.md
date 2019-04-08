@@ -109,11 +109,11 @@ Os alunos poderão enviar os Slides com 2 dias de antecedência para uma pré-an
 
 | Aluno                              | Tópico                           | Livro           | Data  |
 |------------------------------------|----------------------------------|-----------------|-------|
-| Adonias Alcantara De Souza Neto    | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 15/04 |
+| Adonias Alcantara De Souza Neto    |                                  |                 |       |
 | Adriano De Jesus Passos            |                                  |                 |       |
 | Alexandre Pedrecal Campos          |                                  |                 |       |
-| Brandon Antunes Neri Ribeiro       |                                  |                 |       |
-| Bruna Oliveira Hermenegildo        |                                  |                 |       |
+| Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 15/04 |
+| Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 15/04 |
 | Camila Dias Barbosa                |                                  |                 |       |
 | Daniel Lucas Santana Santos        |                                  |                 |       |
 | Eduardo Dantas Do Nascimento       |                                  |                 |       |
