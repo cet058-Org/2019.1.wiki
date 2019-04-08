@@ -109,6 +109,7 @@ Os alunos poderão enviar os Slides com 2 dias de antecedência para uma pré-an
 
 ## Material de suporte
 
+Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela equipe no seminário. A catalogação deste material deve ser feita neste wiki na seção [Material de Apoio para Seminários](material-de-apoio-para-seminarios). Vamos tentar com isso criar um extenso catálogo de materiais didáticos que poderão melhorar o entendimento dos tópicos abordados.
 
 <a name="equipes-e-apresentacoes"></a>
 ## Equipes e Apresentações
@@ -149,6 +150,7 @@ Os alunos poderão enviar os Slides com 2 dias de antecedência para uma pré-an
 
 [AHO, Alfred V. .. [et al.]. Compiladores: princípios, técnicas e ferramentas - 2ª edição. Pearson 648 ISBN 9788588639249]() - Disponível na Biblioteca
 
+<a name="material-de-apoio-para-seminarios"></a>
 ## Material de Apoio para Seminários
 
 ### Autômatos e Analisadores Léxicos (Parte 1)
