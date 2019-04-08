@@ -5,9 +5,12 @@ Bem-vindos ao nosso wiki para a disciplina CET058!
 - [Avaliações](#avaliacoes)
 - [Detalhes do Projeto](#detalhes-do-projeto)
    - [Analisador Léxico](#analisador-lexico)
-   - [Equipes 2019.1](equipes_2019.1)
+   - [Equipes 2019.1](#equipes_2019.1)
 - [Seminários](#seminarios)
+   - [Material de Apoio](#material-de-apoio)
+   - [Equipes e Apresentações](#equipes-e-apresentacoes)
 - [Bibliografia e Referências](#bibliografia-e-referencias)
+   - [Material de Apoio para Seminários](#material-de-apoio-para-seminarios)
 
 # Slides
 
@@ -107,7 +110,7 @@ Seguiremos com a disciplina em um esquema de seminários, que irão valer uma no
 
 Os alunos poderão enviar os Slides com 2 dias de antecedência para uma pré-análise do Professor, que irá indicar pontos que necessitam ser aprefeiçoados ou revistos.
 
-## Material de suporte
+## Material de Apoio
 
 Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela equipe no seminário. A catalogação deste material deve ser feita neste wiki na seção [Material de Apoio para Seminários](material-de-apoio-para-seminarios). Vamos tentar com isso criar um extenso catálogo de materiais didáticos que poderão melhorar o entendimento dos tópicos abordados.
 
