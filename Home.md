@@ -6,6 +6,7 @@ Bem-vindos ao nosso wiki para a disciplina CET058!
 - [Detalhes do Projeto](#detalhes-do-projeto)
    - [Analisador Léxico](#analisador-lexico)
    - [Equipes 2019.1](equipes_2019.1)
+- [Seminários](#seminarios)
 - [Bibliografia e Referências](#bibliografia-e-referencias)
 
 # Slides
@@ -98,7 +99,39 @@ O analisador léxico deverá então identificar os tokens.
 11. Gabriel Figueiredo (gfgoes) e Marcos Fortuna (MarcosFortuna) - <https://github.com/MarcosFortuna/CET-058-2019.1->
 12. Márcio André (androca) e Victor Batista? - <https://github.com/androca/compiladores> (Wiki <https://github.com/batista-victor/CET058/wiki>)
 13. 
- 
+
+<a name="seminarios"></a>
+# Seminários
+
+| Aluno                              | Tópico | Pag. Livro |
+|------------------------------------|--------|------------|
+| Adonias Alcantara De Souza Neto    |        |            |
+| Adriano De Jesus Passos            |        |            |
+| Alexandre Pedrecal Campos          |        |            |
+| Brandon Antunes Neri Ribeiro       |        |            |
+| Bruna Oliveira Hermenegildo        |        |            |
+| Camila Dias Barbosa                |        |            |
+| Daniel Lucas Santana Santos        |        |            |
+| Eduardo Dantas Do Nascimento       |        |            |
+| Eduardo Jose Dos Reis Nobre Junior |        |            |
+| Felipe Oliveira Cardoso            |        |            |
+| Gabriel Figueiredo Góes            |        |            |
+| Higor Belem De Oliveira            |        |            |
+| Ian Andrade Moreira                |        |            |
+| Isaac Állef Santos Cruz            |        |            |
+| Italo Ramos Pinto Da Conceição     |        |            |
+| Janio De Jesús Carvalho Júnior     |        |            |
+| Jefson Alves Matos                 |        |            |
+| Marcio Andre Oliveira Santos       |        |            |
+| Marcos Rogerio Pinheiro Sousa      |        |            |
+| Marcos Vinicius Fortuna Figueiredo |        |            |
+| Matheus Almeida Santos Anjos       |        |            |
+| Raí Sales Pereira Bizerra          |        |            |
+| Thales Augusto Ramos Vieira        |        |            |
+| Thiago Bomfim Da Silva             |        |            |
+| Valber Francisco Dos Santos        |        |            |
+| Victor Batista De Oliveira         |        |            |
+
 <a name="bibliografia-e-referencias"></a>
 # Bibliografia e Referências 
 
