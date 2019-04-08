@@ -103,6 +103,10 @@ O analisador léxico deverá então identificar os tokens.
 <a name="seminarios"></a>
 # Seminários
 
+Seguiremos com a disciplina em um esquema de seminários, que irão valer uma nota. O seminário deverá ser realizado na data e com o tema definido na tabela abaixo. O seminário deverá discorrer sobre o tema selecionado em um conjunto de slides. Além da teoria o aluno deverá escolher 3 exercícios que ele considere essêncial para o entendimento do tópico abordado, estes exercícios deverão ser resolvidos pelo aluno na ordem que achar mais adequada durante a apresentação. Será avaliada a fluidez da apresentação, o conteúdo, a estrutura dos slides bem como a escolha e resolução dos exercícios (A escolha de somente exercícios básicos, ou aqueles que não se encaixem com o as principais características do tópico receberão menor pontuação.
+
+Os alunos poderão enviar os Slides com 2 dias de antecedência para uma pré-análise do Professor, que irá indicar pontos que necessitam ser aprefeiçoados ou revistos.
+
 | Aluno                              | Tópico                           | Livro           | Data  |
 |------------------------------------|----------------------------------|-----------------|-------|
 | Adonias Alcantara De Souza Neto    | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 15/04 |
