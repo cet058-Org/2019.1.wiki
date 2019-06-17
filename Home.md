@@ -34,9 +34,11 @@ Abaixo os exercícios que servirão de base para as avaliações.
 <a name="avaliacoes"></a>
 # Avaliações
 
-- 08/04/2019 - Prova 1
-- 10/06/2019 - Prova 2
-- 26/06/2019 - Projeto Final de Compiladores
+| Tipo                    | Data                     |
+|-------------------------|--------------------------|
+|Seminários               | ao longo do semestre     | 
+|Projeto Final            | Aguardar novo calendário | 
+|Prova                    | Aguardar novo calendário |
 
 # Detalhes do Projeto
 
