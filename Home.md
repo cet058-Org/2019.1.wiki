@@ -85,6 +85,16 @@ da linguagem deve ser feita no Wiki do seu repositório.
 Como entrada, dê um programa que recebe como entrada um vetor e faz uma busca sequencial por um número específico.
 O analisador léxico deverá então identificar os tokens.
 
+### Avaliação
+
+Abaixo os critérios de avaliação para o Analisador Léxico.
+
+    1. Documentação descrevendo os tokens e lexemas da linguage, motivação para a linguagem escolhida/criada, Wiki ou README do repositório.
+    2. Código fonte em Flex no GitHub + Exemplos de Entrada + Arquivos com Saídas esperadas;
+    3. Legibilidade do Código;
+    4. Reconhecimento de todos os Tokes;
+    5. Entradas customizadas por mim, baseadas na descrição da linguagem definida na documentação, para análise de casos não previstos nos exemplos fornecidos.
+
 <a name="equipes"></a>
 ## Equipes 2019.1
 
