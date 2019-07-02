@@ -129,6 +129,8 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 <a name="equipes-e-apresentacoes"></a>
 ## Equipes e Apresentações
 
+**Atenção: Nos restam 8 semanas de aulas e temos 13 grupos, sendo assim deveremos fazer duas apresentações de 50 minutos nas quartas-feiras (ao todo 8 dias para apresentações). As apresentações deverão se encerrarão no dia 21/08.**
+
 | Aluno                              | Tópico                           | Livro           | Data  |
 |------------------------------------|----------------------------------|-----------------|-------|
 | Adonias Alcantara De Souza Neto    |                                  |                 |       |
