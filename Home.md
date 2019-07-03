@@ -136,8 +136,8 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 | Adonias Alcantara De Souza Neto    |                                  |                 |       |
 | Adriano De Jesus Passos            |                                  |                 |       |
 | Alexandre Pedrecal Campos          |                                  |                 |       |
-| Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 19/06 |
-| Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seção 3.6 e 3.7 | 19/06 |
+| Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seção 4.1, 4.2 e 4.3 | 19/06 |
+| Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seção 4.1, 4.2 e 4.3 | 19/06 |
 | Camila Dias Barbosa                |                                  |                 |       |
 | Daniel Lucas Santana Santos        |                                  |                 |       |
 | Eduardo Dantas Do Nascimento       |                                  |                 |       |
@@ -149,13 +149,13 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 | Isaac Állef Santos Cruz            |                                  |                 |       |
 | Italo Ramos Pinto Da Conceição     |                                  |                 |       |
 | Janio De Jesús Carvalho Júnior     |                                  |                 |       |
-| Jefson Alves Matos                 |                                  |                 |       |
+| Jefson Alves Matos                 |                                  | Seção 3.6 e 3.7 |       |
 | Marcio Andre Oliveira Santos       |                                  |                 |       |
 | Marcos Rogerio Pinheiro Sousa      |                                  |                 |       |
 | Marcos Vinicius Fortuna Figueiredo |                                  |                 |       |
 | Matheus Almeida Santos Anjos       |                                  |                 |       |
 | Raí Sales Pereira Bizerra          |                                  |                 |       |
-| Thales Augusto Ramos Vieira        |                                  |                 |       |
+| Thales Augusto Ramos Vieira        |                                  | Seção 3.6 e 3.7 |       |
 | Thiago Bomfim Da Silva             |                                  |                 |       |
 | Valber Francisco Dos Santos        |                                  |                 |       |
 | Victor Batista De Oliveira         |                                  |                 |       |
