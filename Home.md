@@ -133,13 +133,13 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 
 | Aluno                              | Tópico                           | Livro           | Data  |
 |------------------------------------|----------------------------------|-----------------|-------|
-| Adonias Alcantara De Souza Neto    |                                  |                 |       |
+| Adonias Alcantara De Souza Neto    | Tradução Dirigida por Sintaxe    | Seções 5.1, 5.2, 5.3 e 5.4 | 29/06 |
 | Adriano De Jesus Passos            |                                  |                 |       |
 | Alexandre Pedrecal Campos          |                                  |                 |       |
 | Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seção 4.1, 4.2 e 4.3 | 19/06 |
 | Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seção 4.1, 4.2 e 4.3 | 19/06 |
 | Camila Dias Barbosa                | Análise sintática ascendente e descendente|Seções 4.4 e 4.5| 24/06 |
-| Daniel Lucas Santana Santos        |                                  |                 |       |
+| Daniel Lucas Santana Santos        | Geração de Código Intermediário  | Seções 6.1 à 6.5 | 31/07 |
 | Eduardo Dantas Do Nascimento       |                                  |                 |       |
 | Eduardo Jose Dos Reis Nobre Junior |                                  |                 |       |
 | Felipe Oliveira Cardoso            |                                  |                 |       |
@@ -156,8 +156,8 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 | Matheus Almeida Santos Anjos       |                                  |                 |       |
 | Raí Sales Pereira Bizerra          |                                  |                 |       |
 | Thales Augusto Ramos Vieira        |                                  | Seção 3.6 e 3.7 |       |
-| Thiago Bomfim Da Silva             |                                  |                 |       |
-| Valber Francisco Dos Santos        |                                  |                 |       |
+| Thiago Bomfim Da Silva             | Tradução Dirigida por Sintaxe    | Seções 5.1, 5.2, 5.3 e 5.4 | 29/06 |
+| Valber Francisco Dos Santos        | Geração de Código Intermediário  | Seções 6.1 à 6.5 | 31/07 |
 | Victor Batista De Oliveira         |                                  |                 |       |
 
 <a name="bibliografia-e-referencias"></a>
