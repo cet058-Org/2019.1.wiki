@@ -138,21 +138,21 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 | Alexandre Pedrecal Campos          |                                  |                 |       |
 | Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seção 4.1, 4.2 e 4.3 | 19/06 |
 | Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seção 4.1, 4.2 e 4.3 | 19/06 |
-| Camila Dias Barbosa                |                                  |                 |       |
+| Camila Dias Barbosa                | Análise sintática ascendente e descendente|Seções 4.4 e 4.5| 24/06 |
 | Daniel Lucas Santana Santos        |                                  |                 |       |
 | Eduardo Dantas Do Nascimento       |                                  |                 |       |
 | Eduardo Jose Dos Reis Nobre Junior |                                  |                 |       |
 | Felipe Oliveira Cardoso            |                                  |                 |       |
-| Gabriel Figueiredo Góes            |                                  |                 |       |
+| Gabriel Figueiredo Góes            | Análise LR e Gramáticas Ambiguas |Seções 4.6, 4.7 e 4.8 | 24/06 |
 | Higor Belem De Oliveira            |                                  |                 |       |
-| Ian Andrade Moreira                |                                  |                 |       |
+| Ian Andrade Moreira                | Análise sintática ascendente e descendente|Seções 4.4 e 4.5| 24/06 |
 | Isaac Állef Santos Cruz            |                                  |                 |       |
 | Italo Ramos Pinto Da Conceição     |                                  |                 |       |
 | Janio De Jesús Carvalho Júnior     |                                  |                 |       |
 | Jefson Alves Matos                 |                                  | Seção 3.6 e 3.7 |       |
 | Marcio Andre Oliveira Santos       |                                  |                 |       |
 | Marcos Rogerio Pinheiro Sousa      |                                  |                 |       |
-| Marcos Vinicius Fortuna Figueiredo |                                  |                 |       |
+| Marcos Vinicius Fortuna Figueiredo | Análise LR e Gramáticas Ambiguas |Seções 4.6, 4.7 e 4.8 | 24/06 |
 | Matheus Almeida Santos Anjos       |                                  |                 |       |
 | Raí Sales Pereira Bizerra          |                                  |                 |       |
 | Thales Augusto Ramos Vieira        |                                  | Seção 3.6 e 3.7 |       |
