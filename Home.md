@@ -136,8 +136,8 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 | Adonias Alcantara De Souza Neto    | Tradução Dirigida por Sintaxe    | Seções 5.1, 5.2, 5.3 e 5.4 | 29/06 |
 | Adriano De Jesus Passos            |                                  |                 |       |
 | Alexandre Pedrecal Campos          |                                  |                 |       |
-| Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seção 4.1, 4.2 e 4.3 | 19/06 |
-| Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seção 4.1, 4.2 e 4.3 | 19/06 |
+| Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seções 4.1, 4.2 e 4.3 | 19/06 |
+| Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seções 4.1, 4.2 e 4.3 | 19/06 |
 | Camila Dias Barbosa                | Análise sintática ascendente e descendente|Seções 4.4 e 4.5| 24/06 |
 | Daniel Lucas Santana Santos        | Geração de Código Intermediário  | Seções 6.1 à 6.5 | 31/07 |
 | Eduardo Dantas Do Nascimento       |                                  |                 |       |
@@ -149,13 +149,13 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 | Isaac Állef Santos Cruz            |                                  |                 |       |
 | Italo Ramos Pinto Da Conceição     |                                  |                 |       |
 | Janio De Jesús Carvalho Júnior     |                                  |                 |       |
-| Jefson Alves Matos                 |                                  | Seção 3.6 e 3.7 |       |
+| Jefson Alves Matos                 |Autômatos e Analisadores Léxicos  | Seções 3.6 e 3.7 | 10/07 |
 | Marcio Andre Oliveira Santos       |                                  |                 |       |
 | Marcos Rogerio Pinheiro Sousa      |                                  |                 |       |
 | Marcos Vinicius Fortuna Figueiredo | Análise LR e Gramáticas Ambiguas |Seções 4.6, 4.7 e 4.8 | 24/06 |
 | Matheus Almeida Santos Anjos       |                                  |                 |       |
 | Raí Sales Pereira Bizerra          |                                  |                 |       |
-| Thales Augusto Ramos Vieira        |                                  | Seção 3.6 e 3.7 |       |
+| Thales Augusto Ramos Vieira        |Autômatos e Analisadores Léxicos  | Seções 3.6 e 3.7 | 10/07 |
 | Thiago Bomfim Da Silva             | Tradução Dirigida por Sintaxe    | Seções 5.1, 5.2, 5.3 e 5.4 | 29/06 |
 | Valber Francisco Dos Santos        | Geração de Código Intermediário  | Seções 6.1 à 6.5 | 31/07 |
 | Victor Batista De Oliveira         |                                  |                 |       |
