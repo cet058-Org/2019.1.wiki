@@ -148,7 +148,7 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 | Ian Andrade Moreira                | Análise sintática ascendente e descendente|Seções 4.4 e 4.5| 24/06 |
 | Isaac Állef Santos Cruz            | Geração de Código                | Seções 8.5 a 8.9|       |
 | Italo Ramos Pinto Da Conceição     |                                  |                 |       |
-| Janio De Jesús Carvalho Júnior     |                                  |                 |       |
+| Janio De Jesús Carvalho Júnior     |Análise sintática ascendente e descendente|Seções 4.4 e 4.5| 24/06 |
 | Jefson Alves Matos                 |Autômatos e Analisadores Léxicos  | Seções 3.6 e 3.7 | 10/07 |
 | Marcio Andre Oliveira Santos       |                                  |                 |       |
 | Marcos Rogerio Pinheiro Sousa      | Coleta de Lixo                   |                 |       |
