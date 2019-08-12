@@ -135,7 +135,7 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 |------------------------------------|----------------------------------|-----------------|-------|
 | Adonias Alcantara De Souza Neto    | Tradução Dirigida por Sintaxe    | Seções 5.1, 5.2, 5.3 e 5.4 | 29/06 |
 | Adriano De Jesus Passos            |                                  |                 |       |
-| Alexandre Pedrecal Campos          |                                  |                 |       |
+| Alexandre Pedrecal Campos          | Geração de Código                | Seções 8.1 a 8.4|       |
 | Brandon Antunes Neri Ribeiro       | Autômatos e Analisadores Léxicos | Seções 4.1, 4.2 e 4.3 | 19/06 |
 | Bruna Oliveira Hermenegildo        | Autômatos e Analisadores Léxicos | Seções 4.1, 4.2 e 4.3 | 19/06 |
 | Camila Dias Barbosa                | Análise sintática ascendente e descendente|Seções 4.4 e 4.5| 24/06 |
@@ -143,17 +143,17 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 | Eduardo Dantas Do Nascimento       |                                  |                 |       |
 | Eduardo Jose Dos Reis Nobre Junior | Ambientes de Execução            |                 |       |
 | Felipe Oliveira Cardoso            | Coleta de Lixo                   |                 |       |
-| Gabriel Figueiredo Góes            | Análise LR e Gramáticas Ambiguas |Seções 4.6, 4.7 e 4.8 | 24/06 |
-| Higor Belem De Oliveira            |                                  |                 |       |
+| Gabriel Figueiredo Góes            | Análise LR e Gramáticas Ambiguas | Seções 4.6, 4.7 e 4.8 | 24/06 |
+| Higor Belem De Oliveira            | Geração de Código                | Seções 8.5 a 8.9|       |
 | Ian Andrade Moreira                | Análise sintática ascendente e descendente|Seções 4.4 e 4.5| 24/06 |
-| Isaac Állef Santos Cruz            |                                  |                 |       |
+| Isaac Állef Santos Cruz            | Geração de Código                | Seções 8.5 a 8.9|       |
 | Italo Ramos Pinto Da Conceição     |                                  |                 |       |
 | Janio De Jesús Carvalho Júnior     |                                  |                 |       |
 | Jefson Alves Matos                 |Autômatos e Analisadores Léxicos  | Seções 3.6 e 3.7 | 10/07 |
 | Marcio Andre Oliveira Santos       |                                  |                 |       |
 | Marcos Rogerio Pinheiro Sousa      | Coleta de Lixo                   |                 |       |
-| Marcos Vinicius Fortuna Figueiredo | Análise LR e Gramáticas Ambiguas |Seções 4.6, 4.7 e 4.8 | 24/06 |
-| Matheus Almeida Santos Anjos       |                                  |                 |       |
+| Marcos Vinicius Fortuna Figueiredo | Análise LR e Gramáticas Ambiguas | Seções 4.6, 4.7 e 4.8 | 24/06 |
+| Matheus Almeida Santos Anjos       | Geração de Código                | Seções 8.1 a 8.4|       |
 | Raí Sales Pereira Bizerra          | Ambientes de Execução            |                 |       |
 | Thales Augusto Ramos Vieira        |Autômatos e Analisadores Léxicos  | Seções 3.6 e 3.7 | 10/07 |
 | Thiago Bomfim Da Silva             | Tradução Dirigida por Sintaxe    | Seções 5.1, 5.2, 5.3 e 5.4 | 29/06 |
