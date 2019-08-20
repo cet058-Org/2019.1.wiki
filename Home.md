@@ -178,4 +178,8 @@ Os alunos deverão sugerir materiais de suporte que poderão ser utilizados pela
 
 [Slides sobre Análise Sintática com Bison](https://elearning.dei.unipd.it/pluginfile.php/104625/mod_resource/content/1/04%20-%20Syntax%20Analysis%20%28part%20II%20-%20Bison%29.pdf)
 
+## Ferramentas
+
+[Visualizador de Árvore Sintática](http://mshang.ca/syntree/)
+
 # Perguntas e Respostas <a name="perguntas-e-respostas"></a>
